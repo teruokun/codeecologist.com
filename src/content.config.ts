@@ -87,6 +87,13 @@ const site = defineCollection({
         items: z.array(z.object({ title: text, body: text.optional() })),
       }),
     }),
+    pricing: z.object({
+      heading: text,
+      intro: text,
+      items: z.array(z.object({ title: text, price: text })),
+      rates: text,
+      terms: text,
+    }),
     proof: z.array(
       z.object({
         lead: text,

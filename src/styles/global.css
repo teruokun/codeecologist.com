@@ -328,6 +328,29 @@ h2 {
   font-size: 15px;
 }
 
+/* Pricing */
+.prices {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.prices li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.rates {
+  margin: 20px 0 0;
+}
+
+.terms {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 .two {
   display: grid;
   grid-template-columns: 1fr 1fr;

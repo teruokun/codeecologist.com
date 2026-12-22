@@ -147,8 +147,22 @@ test('services: kinds of work and kinds of contract are separate lists', () => {
   const services = home.slice(start, home.indexOf('</section>', start));
   assert.ok(services.includes('class="two"') && services.includes('class="engagements"'));
   assert.ok(!services.includes('class="tag"'), 'service cards carry no pricing tag');
+  assert.ok(!/\$\d/.test(services), 'prices appear only in the pricing section');
   assert.ok(!/on call|incident response/i.test(home), 'no on-call or incident-response offer');
   assert.ok(!home.includes('Standards work'), 'no standards-work claim');
+});
+
+test('pricing: its own section, linked from the nav, with every price', () => {
+  const site = build('pricing');
+  assert.ok(site.ok, site.output);
+  const home = site.read('index.html');
+  assert.ok(home.includes('href="/#pricing"'), 'nav links to the pricing section');
+  const start = home.indexOf('id="pricing"');
+  assert.ok(start > 0, 'homepage has a #pricing section');
+  const pricing = home.slice(start, home.indexOf('</section>', start));
+  for (const price of ['$5,000', '$8,000', '$6,000', '$1,800 a month', '$2,000 a day', '$250 an hour']) {
+    assert.ok(pricing.includes(price), `${price} is shown`);
+  }
 });
 
 /** Run the placeholder check against a build directory, without the override. */
