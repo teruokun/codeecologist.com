@@ -38,14 +38,17 @@ home:
         body: "Bring coding agents into your workflow while keeping track of what they add to your code, dependencies and builds."
       - title: "On-demand advisor"
         body: "A senior voice for architecture reviews and scalability assessments."
-    # The engagement subtitle and each item's body are optional.
-    engagements:
-      heading: "Ways to work together"
-      items:
-        - title: "Fixed-scope, fixed-price project"
-        - title: "Daily rate"
-        - title: "Hourly"
-        - title: "Monthly retainer"
+
+  # Prices live only here, never on the service cards above.
+  pricing:
+    heading: "Pricing"
+    intro: "Most projects have a fixed scope and a fixed price, agreed before work starts. You’ll get an exact quote after a free 45-minute intro call."
+    items:
+      - title: "Smaller or open-ended work"
+        price: "$2,000 a day or $250 an hour"
+      - title: "On-demand advisor"
+        price: "starts at $1,800 a month for 8 hours, with discounts when you prepay for more time"
+    terms: "Prices are in US dollars and don’t include travel or any sales tax that applies."
 
   proof:
     - lead: "Experience at scale"

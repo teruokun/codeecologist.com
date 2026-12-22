@@ -79,13 +79,14 @@ const site = defineCollection({
     services: z.object({
       heading: text,
       subtitle: text,
-      // What Jeff does, kept separate from how he can be engaged.
+      // What Jeff does. Prices and kinds of contract belong in `pricing`.
       items: z.array(z.object({ title: text, body: text })),
-      engagements: z.object({
-        heading: text,
-        subtitle: text.optional(),
-        items: z.array(z.object({ title: text, body: text.optional() })),
-      }),
+    }),
+    pricing: z.object({
+      heading: text,
+      intro: text,
+      items: z.array(z.object({ title: text, price: text })),
+      terms: text,
     }),
     proof: z.array(
       z.object({

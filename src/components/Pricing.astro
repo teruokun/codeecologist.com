@@ -1,0 +1,20 @@
+---
+import { getHomeCopy } from '../lib/copy';
+
+const { pricing } = await getHomeCopy();
+---
+
+<section class="section" id="pricing" aria-labelledby="pricing-heading">
+  <h2 id="pricing-heading">{pricing.heading}</h2>
+  <p class="sub">{pricing.intro}</p>
+  <ul class="prices">
+    {
+      pricing.items.map((item) => (
+        <li>
+          <b>{item.title}:</b> {item.price}
+        </li>
+      ))
+    }
+  </ul>
+  <p class="terms">{pricing.terms}</p>
+</section>
