@@ -161,7 +161,7 @@ test('pricing: its own section, linked from the nav, with rates but no project p
   const start = home.indexOf('id="pricing"');
   assert.ok(start > 0, 'homepage has a #pricing section');
   const pricing = home.slice(start, home.indexOf('</section>', start));
-  for (const price of ['$2,000 a day', '$250 an hour', 'starts at $1,800 a month for 8 hours, with further discounts when you prepay for more time']) {
+  for (const price of ['$2,000 a day', '$250 an hour', 'starts at $1,800 a month for 8 hours, with discounts when you prepay for more time']) {
     assert.ok(pricing.includes(price), `${price} is shown`);
   }
   assert.equal(pricing.match(/\$\d/g).length, 3, 'project work is quoted, not priced here');
