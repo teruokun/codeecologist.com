@@ -298,36 +298,6 @@ h2 {
   margin: 0 0 24px;
 }
 
-/* Services: kinds of contract, below the kinds of work */
-.subhead {
-  margin: 32px 0 6px;
-  font-size: 20px;
-}
-
-.engagements {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 12px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.engagements .card {
-  padding: 14px 18px;
-}
-
-.engagements h4 {
-  margin: 0;
-  font-size: 16px;
-}
-
-.engagements p {
-  margin: 6px 0 0;
-  color: var(--muted);
-  font-size: 15px;
-}
-
 /* Pricing */
 .prices {
   margin: 0;
@@ -341,12 +311,8 @@ h2 {
   border-bottom: 1px solid var(--line);
 }
 
-.rates {
-  margin: 20px 0 0;
-}
-
 .terms {
-  margin: 6px 0 0;
+  margin: 16px 0 0;
   color: var(--muted);
   font-size: 14px;
 }

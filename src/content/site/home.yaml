@@ -38,29 +38,16 @@ home:
         body: "Bring coding agents into your workflow while keeping track of what they add to your code, dependencies and builds."
       - title: "On-demand advisor"
         body: "A senior voice for architecture reviews and scalability assessments."
-    # The engagement subtitle and each item's body are optional.
-    engagements:
-      heading: "Ways to work together"
-      items:
-        - title: "Fixed-scope, fixed-price project"
-        - title: "Daily rate"
-        - title: "Hourly"
-        - title: "Monthly retainer"
 
   # Prices live only here, never on the service cards above.
   pricing:
     heading: "Pricing"
-    intro: "Most projects have a fixed scope and a fixed price, agreed before work starts. These are starting points, and you’ll get an exact quote after a free 45-minute intro call."
+    intro: "Most projects have a fixed scope and a fixed price, agreed before work starts. You’ll get an exact quote after a free 45-minute intro call."
     items:
-      - title: "Supply chain risk assessment"
-        price: "from $5,000 for one product with up to 2 repositories"
-      - title: "Build and pipeline hardening"
-        price: "from $8,000 for one repository and its build pipeline"
-      - title: "Agentic AI in development"
-        price: "from $6,000 for one team of up to 5 developers"
+      - title: "Smaller or open-ended work"
+        price: "$2,000 a day or $250 an hour"
       - title: "On-demand advisor"
         price: "from $1,800 a month for 8 hours"
-    rates: "For smaller or open-ended work, I charge $2,000 a day or $250 an hour."
     terms: "Prices are in US dollars and don’t include travel or any sales tax that applies."
 
   proof:
