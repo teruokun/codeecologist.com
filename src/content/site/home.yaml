@@ -12,10 +12,10 @@
 
 home:
   site_name: Code Ecologist
-  meta_description: "Jeff Edwards is a Seattle-based software supply chain consultant who helps teams understand, secure and sustain the open source software they depend on."
+  meta_description: "Jeff Edwards is a Seattle-based software supply chain engineer who helps teams understand, secure and sustain the open source software they depend on."
 
   hero:
-    eyebrow: "Jeff Edwards · Software supply chain consultant"
+    eyebrow: "Jeff Edwards · Software supply chain engineer"
     headline: "Open source software is an evolving ecosystem. I can help you evolve alongside it."
     lead: "I help companies and product owners build sustainable practices for using open source software over the long term. I spent 15 years at AWS, including more than 5 building the tools and practices behind Amazon's own use of open source. That work spanned a wide range of use cases and regulatory needs, and I can help you with everything from dependency risk to build provenance and SBOMs."
     primary_cta: "Book a 45-minute intro call"

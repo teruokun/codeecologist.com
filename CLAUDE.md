@@ -1,6 +1,6 @@
 # CLAUDE.md: codeecologist.com
 
-This is the website and infrastructure for **Jeff, an independent consultant in Seattle** ("code ecologist": software supply chain security, dependency and package-ecosystem health, build provenance). Jeff maintains BuildWarden (https://github.com/buildwarden/buildwarden, Apache-2.0).
+This is the website and infrastructure for **Jeff, an independent (freelance) software engineer in Seattle** ("code ecologist": software supply chain security, dependency and package-ecosystem health, build provenance). Jeff maintains BuildWarden (https://github.com/buildwarden/buildwarden, Apache-2.0).
 
 The site is also a **portfolio piece**: its own supply chain must be exemplary *and simple enough to explain on one page*. Every choice here should be one Jeff would defend in front of a client.
 
