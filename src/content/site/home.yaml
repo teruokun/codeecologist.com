@@ -17,7 +17,7 @@ home:
   hero:
     eyebrow: "Jeff Edwards · Software supply chain engineer"
     headline: "Open source software is an evolving ecosystem. I can help you evolve alongside it."
-    lead: "I help companies and product owners build sustainable practices for using open source software over the long term. I spent 15 years at AWS, including more than 5 building the tools and practices behind Amazon's own use of open source. That work spanned a wide range of use cases and regulatory needs, and I can help you with everything from dependency risk to build provenance and SBOMs."
+    lead: "I build the tools and practices that let companies and product owners use open source software sustainably over the long term. I spent 15 years at AWS, including more than 5 building the tools and practices behind Amazon's own use of open source. That work spanned a wide range of use cases and regulatory needs, and I can work hands-on with your team on everything from dependency risk to build provenance and SBOMs."
     primary_cta: "Book a 45-minute intro call"
     secondary_cta: "See services"
     # Optional claim.
@@ -36,7 +36,7 @@ home:
         body: "SLSA-aligned builds, SBOMs and other transparency documents people actually use, and dependency policy that works at scale without slowing teams down."
       - title: "Agentic AI in development"
         body: "Bring coding agents into your workflow while keeping track of what they add to your code, dependencies and builds."
-      - title: "On-demand advisor"
+      - title: "On-call engineering review"
         body: "A senior voice for architecture reviews and scalability assessments."
 
   # Prices live only here, never on the service cards above.
@@ -46,7 +46,7 @@ home:
     items:
       - title: "Smaller or open-ended work"
         price: "$2,000 a day or $250 an hour"
-      - title: "On-demand advisor"
+      - title: "On-call engineering review"
         price: "starts at $1,800 a month for 8 hours, with discounts when you prepay for more time"
     terms: "Prices are in US dollars and don’t include travel or any sales tax that applies."
 
