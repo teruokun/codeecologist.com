@@ -12,32 +12,32 @@
 
 home:
   site_name: Code Ecologist
-  meta_description: "Jeff Edwards is a Seattle-based software supply chain consultant who helps teams understand, secure and sustain the open source software they depend on."
+  meta_description: "Jeff Edwards is a Seattle-based software supply chain engineer who helps teams understand, secure and sustain the open source software they depend on."
 
   hero:
-    eyebrow: "Jeff Edwards · Software supply chain consultant"
+    eyebrow: "Jeff Edwards · Software supply chain engineer"
     headline: "Open source software is an evolving ecosystem. I can help you evolve alongside it."
-    lead: "I help companies and product owners build sustainable practices for using open source software over the long term. I spent 15 years at AWS, including more than 5 building the tools and practices behind Amazon's own use of open source. That work spanned a wide range of use cases and regulatory needs, and I can help you with everything from dependency risk to build provenance and SBOMs."
+    lead: "I build the tools and practices that let companies and product owners use open source software sustainably over the long term. I spent 15 years at AWS, including more than 5 building the tools and practices behind Amazon's own use of open source. That work spanned a wide range of use cases and regulatory needs, and I can work hands-on with your team on everything from dependency risk to build provenance and SBOMs."
     primary_cta: "Book a 45-minute intro call"
-    secondary_cta: "See services"
+    secondary_cta: "See what I build"
     # Optional claim.
-    availability: "Taking new engagements: 3 days/week available"
+    availability: "Taking new projects: 3 days/week available"
     graph_alt: "Dependency graph illustration"
     graph_label_root: "Your app"
     graph_label_keystone: "A risk you didn't pick"
 
   services:
     heading: "What I do"
-    subtitle: "Practical help that starts from where your team is today."
+    subtitle: "Hands-on engineering that starts from where your codebase is today."
     items:
-      - title: "Supply chain risk assessment"
-        body: "A map of what you depend on today, where the risk is concentrated, and a plan to reduce it, with optional hands-on help carrying it out."
+      - title: "Dependency inventory and remediation"
+        body: "I set up the tooling that maps what you depend on and where the risk is concentrated, then carry out the upgrades, replacements and patches that reduce it."
       - title: "Build & pipeline hardening"
-        body: "SLSA-aligned builds, SBOMs and other transparency documents people actually use, and dependency policy that works at scale without slowing teams down."
+        body: "I implement SLSA-aligned builds, SBOMs and other transparency documents people actually use, and dependency policy checks that work at scale without slowing teams down."
       - title: "Agentic AI in development"
-        body: "Bring coding agents into your workflow while keeping track of what they add to your code, dependencies and builds."
-      - title: "On-demand advisor"
-        body: "A senior voice for architecture reviews and scalability assessments."
+        body: "I set up coding agents in your workflow and build the review gates and controls that keep track of what they add to your code, dependencies and builds."
+      - title: "On-call engineering review"
+        body: "Architecture and scalability reviews from a senior engineer."
 
   # Prices live only here, never on the service cards above.
   pricing:
@@ -46,7 +46,7 @@ home:
     items:
       - title: "Smaller or open-ended work"
         price: "$2,000 a day or $250 an hour"
-      - title: "On-demand advisor"
+      - title: "On-call engineering review"
         price: "starts at $1,800 a month for 8 hours, with discounts when you prepay for more time"
     terms: "Prices are in US dollars and don’t include travel or any sales tax that applies."
 
